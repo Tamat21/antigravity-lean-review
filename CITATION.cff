@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use antigravity-lean-review in benchmarks or workflows, please cite it using this metadata."
+title: "antigravity-lean-review: On-Demand Senior Code Review, Repo Audit, and Shortcut Debt Skill for Google Antigravity"
+version: 1.0.0
+date-released: 2026-12-02
+license: MIT
+repository-code: https://github.com/Tamat21/antigravity-lean-review
+authors:
+  - alias: Tamat21
+keywords:
+  - antigravity
+  - google-antigravity
+  - code-review
+  - code-audit
+  - agent-skills
+  - token-optimization

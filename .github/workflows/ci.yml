@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate manifest, skill, and reference links
+        run: |
+          python - <<'PY'
+          import json, os, re
+          allowed = {
+              "name", "displayName", "version", "description", "author",
+              "homepage", "repository", "logo", "suggestedPrompts", "disabled",
+          }
+          with open("plugin.json", encoding="utf-8") as fh:
+              pj = json.load(fh)
+          bad = set(pj) - allowed
+          assert not bad, f"Unexpected keys in plugin.json: {bad}"
+          assert not os.path.exists("rules/AGENTS.md"), "lean-review is strictly on-demand (must not ship always-on rules/AGENTS.md)"
+          with open("skills/lean-review/SKILL.md", encoding="utf-8") as fh:
+              skill = fh.read()
+          assert re.match(r"^---\r?\n[\s\S]*?\r?\n---\r?\n", skill), "SKILL.md missing frontmatter"
+          assert re.search(r"^name:\s*lean-review\s*$", skill, re.M), "Missing skill name"
+          m = re.search(r"\]\((\./references/[^)]+)\)", skill)
+          assert m, "Missing relative reference link in SKILL.md"
+          ref = os.path.join("skills/lean-review", m.group(1)[2:])
+          assert os.path.isfile(ref), f"Missing reference file: {ref}"
+          print("Validation OK")
+          PY

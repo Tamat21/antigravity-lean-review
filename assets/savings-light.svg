@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 436" width="920" height="436" role="img" aria-label="antigravity-lean-review impact">
+<rect width="920" height="436" rx="12" fill="#FFFFFF"/>
+<rect x="16" y="16" width="888" height="404" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+<text x="36" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2328">antigravity-lean-review — качество ревью и экономия времени</text>
+<text x="36" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606A">On-demand скилл · 0 постоянных правил в AGENTS.md · 1 описание ~60 токенов · адаптация Ponytail 5</text>
+<rect x="36" y="88" width="504" height="290" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+<text x="54" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2328">Полнота обнаружения багов (бенчмарк Ponytail 5)</text>
+<rect x="54" y="126" width="10" height="10" rx="2" fill="#8C959F"/>
+<text x="70" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606A">Без скилла</text>
+<rect x="162" y="126" width="10" height="10" rx="2" fill="#1A7F37"/>
+<text x="178" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1F2328">С алгоритмом lean-review</text>
+<text x="54" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1F2328">Все подсаженные проблемы</text>
+<text x="522" y="168" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#1A7F37">87% → 100% (+13 п.п.)</text>
+<rect x="54" y="176" width="468" height="10" rx="4" fill="#EAECEF"/>
+<rect x="54" y="176" width="407" height="10" rx="4" fill="#8C959F"/>
+<rect x="54" y="190" width="468" height="10" rx="4" fill="#1A7F37"/>
+<text x="54" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1F2328">Поломки вне diff (в вызывающем коде)</text>
+<text x="522" y="232" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#1A7F37">78% → 100% (+22 п.п.)</text>
+<rect x="54" y="240" width="468" height="10" rx="4" fill="#EAECEF"/>
+<rect x="54" y="240" width="365" height="10" rx="4" fill="#8C959F"/>
+<rect x="54" y="254" width="468" height="10" rx="4" fill="#1A7F37"/>
+<text x="54" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1F2328">Цена в промпте (1 скилл vs 3 скилла)</text>
+<text x="522" y="296" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0969DA">~60 ток/ход (−67% веса)</text>
+<rect x="54" y="304" width="468" height="10" rx="4" fill="#EAECEF"/>
+<rect x="54" y="304" width="180" height="10" rx="4" fill="#8C959F"/>
+<rect x="54" y="318" width="60" height="10" rx="4" fill="#0969DA"/>
+<text x="54" y="356" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606A">6 ступеней: Bug → Risk → Scale → Missing test → Speed → Lean</text>
+<rect x="560" y="88" width="324" height="290" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+<text x="578" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2328">Эффект на реальных сессиях</text>
+<rect x="578" y="130" width="288" height="114" rx="8" fill="#F6F8FA" stroke="#4AC26B" stroke-width="1"/>
+<text x="592" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1A7F37">Экономия времени и шума (9 сессий / 7 дн)</text>
+<text x="592" y="182" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#1F2328">5–15 мин</text>
+<text x="852" y="182" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#1A7F37">−0.5–1.5M</text>
+<text x="592" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Вывод: −50–120k · 0 вкусовщины</text>
+<text x="592" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606A">Налог: +0.17M кэша/нед (окупается 3–9×)</text>
+<rect x="578" y="254" width="288" height="110" rx="8" fill="#F6F8FA" stroke="#54AEFF" stroke-width="1"/>
+<text x="592" y="276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0969DA">3 режима в одном скилле</text>
+<text x="592" y="302" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#1F2328">Diff Review · Repo Audit</text>
+<text x="592" y="324" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">+ Реестр долгов shortcut: / ponytail:</text>
+<text x="592" y="346" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1F2328">Нумерация пунктов: «почини 2 и 5»</text>
+<text x="36" y="402" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606A">On-demand скилл ревью и аудита для Google Antigravity · read-only · zero always-on rule overhead</text>
+</svg>

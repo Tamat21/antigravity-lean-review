@@ -1,0 +1,13 @@
+{
+  "name": "lean-review",
+  "displayName": "Lean Code Review & Audit",
+  "version": "1.0.0",
+  "description": "On-demand senior code review, whole-repo quality audit, and shortcut debt ledger skill for Google Antigravity: checks connected callers beyond the diff for bugs, security/data-loss risks, scale issues, missing tests, and bloat with zero always-on rule overhead.",
+  "repository": "https://github.com/Tamat21/antigravity-lean-review",
+  "homepage": "https://github.com/Tamat21/antigravity-lean-review#readme",
+  "suggestedPrompts": [
+    "Review my uncommitted changes for bugs, broken callers outside the diff, security risks, and bloat",
+    "Audit this repository and rank the highest-impact bugs, risks, and dead code to fix first",
+    "Collect all shortcut: comments into a debt ledger and flag any missing an upgrade trigger"
+  ]
+}
